@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.mrlauncher.app.prefs.BackButtonPreference />
+    <Preference android:key="mr_graphics" android:title="Graphics" android:summary="Grafik super low 50-100%" />
+    <Preference android:key="mr_backup" android:title="Backup" android:summary="World, config, pengaturan ke zip" />
+    <Preference android:key="mr_restore" android:title="Restore" android:summary="Pulihkan dari backup" />
+    <Preference android:key="mr_script" android:title="Import Script" android:summary="Upload atau tempel script Lua" />
+    <Preference android:key="mr_performance" android:title="Setup Performance" android:summary="Cek HP dan atur otomatis" />
+    <Preference android:key="mr_clear" android:title="Clear data" android:summary="Pilih data yang dihapus" />
+</PreferenceScreen>

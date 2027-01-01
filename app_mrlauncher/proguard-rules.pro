@@ -1,3 +1,5 @@
+-keep class org.luaj.** { *; }
+-dontwarn org.luaj.**
 # Add project specific ProGuard rules here.
 # By default, the flags in this file are appended to flags specified
 # in C:\tools\adt-bundle-windows-x86_64-20131030\sdk/tools/proguard/proguard-android.txt
